@@ -1,9 +1,9 @@
 # Curriculum-Industry Skill Feature Store Using Feast
 
 ## Student Details
-- **Name:** K Dharanisree
-- **Register Number:** 231FA04F88
-- **Section:** 3
+- **Name:** D.Deepthi
+- **Register Number:** 231FA04931
+- **Section:** 15
 
 ---
 
